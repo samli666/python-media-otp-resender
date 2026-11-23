@@ -1,0 +1,19 @@
+# python-media-otp-resender
+
+> Typed Python service that resends stuck media verification codes and reports delivery events.
+
+## What this repository proves
+
+User outcome: A small typed workflow that decides when to resend a creator verification code and exposes its delivery events.
+Use case: media-verification
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.resend`
+
+Infrai capabilities used: sms.otp, sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_media_verification.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
